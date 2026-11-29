@@ -1,15 +1,22 @@
 # Anvera
 
-Anvera is an independent AI and quantitative research initiative exploring quantitative finance, machine intelligence, and scientific discovery.
+Independent AI and quantitative research initiative exploring financial intelligence, mathematical modeling, and scientific discovery.
 
-## Website
+## Live website
 
-The redesigned homepage is in [`index.html`](./index.html). It is a self-contained static page (HTML, CSS, and JavaScript) with no build step.
+https://anvera-ai.vercel.app/
 
-Live website: https://anvera-ai.vercel.app/
+## Repository contents
 
-The existing `/discovery/` research workspace is still hosted on Vercel, but its source has not yet been added to this repository.
+- `index.html` — Anvera homepage with research divisions, agenda, platform concept, and roadmap.
+- `discovery/index.html` — Discovery v0.4, a local-first workspace for research briefs, source records, CSV analysis, and experiment logs.
 
-## Development
+Both pages are buildless HTML/CSS/JavaScript and can be served locally with `python3 -m http.server 8000`.
 
-Open `index.html` in a browser to preview the homepage. For local serving, run `python3 -m http.server 8000` and visit `http://localhost:8000`.
+The previous Discovery v0.3 PDF/analysis prototype remains available at `/discovery/lab/` in the Vercel deployment. Its source is not yet checked into this repository.
+
+## Notes
+
+- Discovery uses browser localStorage for research records. Data is specific to the browser/device and should be exported for backups.
+- The CSV analysis is descriptive; outputs do not constitute investment recommendations.
+- Product roadmaps and illustrative performance figures are concepts, not live research results.
